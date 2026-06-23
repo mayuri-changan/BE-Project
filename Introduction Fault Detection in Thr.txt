@@ -1,0 +1,9 @@
+Introduction: Fault Detection in Three-Phase Transmission Line System
+
+A three-phase transmission line is a vital part of the electrical power system, used to transmit electrical energy from generating stations to consumers efficiently. During operation, transmission lines are exposed to various environmental and electrical disturbances such as lightning, insulation failure, tree contact, equipment malfunction, and short circuits. These disturbances can cause faults in the transmission line, leading to power interruptions, equipment damage, and reduced system reliability.
+
+Fault detection is the process of identifying the occurrence and location of faults in a transmission line as quickly and accurately as possible. Early detection helps protect electrical equipment, minimizes power outages, and ensures the safe and stable operation of the power system. Common faults in a three-phase transmission line include single line-to-ground (L-G), line-to-line (L-L), double line-to-ground (L-L-G), and three-phase (L-L-L) faults.
+
+Modern fault detection systems use current and voltage sensors along with microcontrollers, relays, and communication technologies to continuously monitor transmission line conditions. When abnormal conditions are detected, the system generates an alert or automatically isolates the faulty section to prevent further damage.
+
+The main objective of a fault detection system is to improve the reliability, safety, and efficiency of power transmission by providing fast and accurate fault identification and protection.
